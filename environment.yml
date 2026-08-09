@@ -1,0 +1,23 @@
+name: unibind
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy>=1.19
+      - matplotlib
+      - einops
+      - timm==0.4.12
+      - iopath
+      - fvcore
+      - pillow
+      - tqdm
+      - ftfy==6.0.1
+      - regex==2022.10.31
+      - scipy
+      - scikit-learn
+
